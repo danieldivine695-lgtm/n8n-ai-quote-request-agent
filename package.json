@@ -1,0 +1,12 @@
+{
+  "name": "n8n-ai-quote-request-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reads quote emails, pulls out products and quantities, opens a HubSpot deal and drafts the reply for a sales rep.",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
